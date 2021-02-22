@@ -1,3 +1,4 @@
+[[TOC]]
 # Possessed
 A scenario for Mansion of Madness 2nd edition.
 
