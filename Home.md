@@ -13,4 +13,8 @@ Additional variation is available with: _'Path of the Serpent'_, _'Sanctum of Tw
 
 This story features tailored Mythos events.
 
+## Credits
+* Written by William van den Broek and Anton Timmermans.
+* Programmed by Anton Timmermans
+* Tested & Reviewed by: Barry Beekers, Vincent Woonijk, and Mark van Koeverden
 
