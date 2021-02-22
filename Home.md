@@ -18,3 +18,7 @@ This story features tailored Mythos events.
 * Programmed by Anton Timmermans
 * Tested & Reviewed by: Barry Beekers, Vincent Woonijk, and Mark van Koeverden
 
+## Translation support
+This link ([Translate Possessed](https://docs.google.com/spreadsheets/d/1FhOLeD1WkKHWen6cYfV5-fOEW125rnc4ft1USNiobMs/edit?usp=sharing)) leads to a google sheet that can be used for creating translations. Inside the sheet, you will find additional instructions on how to do it.
+
+
